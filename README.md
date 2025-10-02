@@ -1,0 +1,2 @@
+# Adaptive-XAI-System-for-Reducing-False-Alarms-in-Patient-Monitoring
+This repository implements an adaptive XAI system designed to reduce false alarms in patient monitoring systems. It uses anomaly detection techniques and machine learning classifiers with adaptive thresholds to minimize alarm fatigue while ensuring patient safety. The system is explainable, providing clear reasoning for each alarm decision.
