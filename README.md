@@ -21,22 +21,21 @@ This repository implements an **adaptive explainable AI system** designed to red
 
 Adaptive-XAI-False-Alarms/
 │
-├── data/                  # Dataset
-│   ├── raw/               # Raw patient data (continuous vitals, alarms, context info)
-│   └── processed/         # Preprocessed and feature-extracted data
+├── data/
+│   ├── raw/
+│   └── processed/
 │
-├── notebooks/             # Jupyter notebooks for EDA and experiments
+├── notebooks/
 │   └── EDA.ipynb
 │
-├── src/                   # Main project code
-│   ├── preprocessing.py   # Data cleaning, normalization, feature extraction
-│   ├── baseline_models.py # Threshold-based and standard ML classifiers
-│   ├── adaptive_model.py  # Adaptive thresholding and deep time-series models
-│   ├── explainability.py  # SHAP, LIME, attention-based explanations
-│   ├── evaluation.py      # Metrics: FPR, FNR, reduction ratio, lead-time, fidelity
-│   └── visualization.py   # Heatmaps, patient-level explanations, baseline comparison
+├── src/
+│   ├── preprocessing.py
+│   ├── baseline_models.py
+│   ├── adaptive_model.py
+│   ├── explainability.py
+│   ├── evaluation.py
+│   └── visualization.py
 │
-├── requirements.txt       # Python packages (numpy, pandas, scikit-learn, torch, shap, lime, matplotlib, seaborn)
-└── README.md              # Project description and instructions
-
+├── requirements.txt
+└── README.md
 
