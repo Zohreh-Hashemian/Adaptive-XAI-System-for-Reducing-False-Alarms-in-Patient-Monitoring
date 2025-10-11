@@ -18,7 +18,7 @@ This repository implements an **adaptive explainable AI system** designed to red
 - Matplotlib & Seaborn
 
 ## Project Structure
-
+```text
 Adaptive-XAI-False-Alarms/
 │
 ├── data/
